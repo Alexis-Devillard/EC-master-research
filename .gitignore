@@ -1,2 +1,3 @@
 # Ignore data files
-data/benchmark/dataset/
+*.pdb
+*.pdb.2
